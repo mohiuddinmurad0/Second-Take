@@ -1,0 +1,120 @@
+.field {
+  display: grid;
+  min-width: 0;
+  gap: 0.25rem;
+}
+
+.label {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.2;
+}
+
+.trigger,
+.content {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--panel);
+  color: var(--ink);
+  font: 400 0.875rem/1.45 var(--sans);
+}
+
+.trigger {
+  display: flex;
+  width: 100%;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  text-align: start;
+}
+
+.trigger:hover,
+.trigger[data-state="open"] {
+  border-color: var(--muted);
+}
+
+.value {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chevron {
+  width: 0.375rem;
+  height: 0.375rem;
+  flex: none;
+  margin-inline: 0.125rem;
+  transform: translateY(-0.0625rem) rotate(45deg);
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  color: var(--muted);
+}
+
+.trigger[data-state="open"] .chevron,
+.chevron[data-direction="up"] {
+  transform: translateY(0.0625rem) rotate(225deg);
+}
+
+.content {
+  z-index: 10;
+  display: flex;
+  width: var(--radix-select-trigger-width);
+  max-height: min(22rem, var(--radix-select-content-available-height));
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 0.375rem 1rem rgb(38 31 27 / 13%);
+}
+
+.options {
+  min-height: 0;
+  padding: 0.25rem;
+}
+
+.option {
+  display: flex;
+  min-height: 2.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-radius: 2px;
+  padding: 0.375rem 0.6875rem;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.option[data-state="checked"] {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.option[data-highlighted] {
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
+  background: var(--paper);
+}
+
+.check {
+  width: 0.4rem;
+  height: 0.65rem;
+  flex: none;
+  transform: translateY(-0.0625rem) rotate(45deg);
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+}
+
+.scrollButton {
+  display: grid;
+  min-height: 1.25rem;
+  flex: none;
+  place-items: center;
+  background: var(--panel);
+}
+
+@media (pointer: coarse) {
+  .option {
+    min-height: 2.75rem;
+  }
+}

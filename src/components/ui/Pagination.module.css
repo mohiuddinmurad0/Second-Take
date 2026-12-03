@@ -1,0 +1,26 @@
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.pagination button {
+  min-width: 2.65rem;
+  padding-inline: 0.65rem;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.pagination button:disabled:hover {
+  border-color: var(--line);
+}
+
+.pagination [aria-current="page"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
