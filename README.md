@@ -44,8 +44,4 @@ Catalogue sample stills are from [Pexels](https://www.pexels.com/license/).
 - [The Last Screening](https://www.pexels.com/photo/empty-red-seats-in-movie-theater-7991179/), [The Weather House](https://www.pexels.com/photo/blurry-city-lights-behind-a-rainy-window-at-night-9501140/), [Low Frequency](https://www.pexels.com/photo/vintage-radio-on-table-19920957/), [The Quiet Mile](https://www.pexels.com/photo/narrow-road-in-misty-forest-5590065/), [Between Stations](https://www.pexels.com/photo/modern-empty-train-station-platform-in-daylight-30011235/)
 - [A Room for Notes](https://www.pexels.com/photo/quiet-library-aisle-with-study-desk-by-window-39903736/), [Almost a Song](https://www.pexels.com/photo/a-piano-standing-in-the-middle-of-a-room-11858825/), [A Road in August](https://www.pexels.com/photo/remote-desert-road-at-sunrise-with-distant-mountains-32901665/), [Field of Hours](https://www.pexels.com/photo/the-field-at-dawn-5948945/), [The Mountain Line](https://www.pexels.com/photo/train-between-mountains-11482487/), [Midnight Kitchen](https://www.pexels.com/photo/traditional-japanese-restaurant-exterior-at-night-35132876/), [Across the River](https://www.pexels.com/photo/view-of-mountains-and-river-from-a-public-vehicle-window-11325748/)
 
-The Quiet Harbor still was made with the built-in ImageGen tool using this prompt.
-
-```text
-Use case: stylized-concept. Asset type: wide sample film still for the fictional drama The Quiet Harbor. Photorealistic cinematic frame, composed at roughly 16:10. A solitary lighthouse keeper in a dark coat stands on rocky coast at blue hour, looking across a calm cold harbor toward a glowing lighthouse. Blue-gray sea, overcast sky, subtle warm beacon, restrained natural film grain. No text, logos, or borders.
-```
+The sample still for The Quiet Harbor was generated with ImageGen.
